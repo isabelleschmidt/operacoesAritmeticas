@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 06</title>
+</head>
+<body>
+    <h1>Endereço</h1>
+    Insira seu logradouro: <input type="text" id="ipt_logradouro"><br>
+    Insira o número da casa:  <input type="text" id="ipt_numero"><br>
+    <button onclick="moro()">Onde eu moro</button><br>
+
+</body>
+</html>
+<script>
+    function moro(){
+        let logradouro = (ipt_logradouro.value);
+        let numero = Number(ipt_numero.value);
+
+        msg1 = `Seu logradouro é ${logradouro}.`
+        msg2 = `O número do seu logradouro é ${numero}`
+        alert(msg1);
+        alert(msg2)
+    }
+</script>

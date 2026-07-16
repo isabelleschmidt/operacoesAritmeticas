@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 05</title>
+</head>
+<body>
+    <h1>Amor ao time</h1><br>
+    Insira seu time: <input type="text" id="ipt_time"><br>
+    Insira a quantidade de títulos que o time possui: <input type="text" id="ipt_titulos"><br>
+    <button onclick="exibir()">Amo meu time</button>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function exibir(){
+        let time = (ipt_time.value);
+        let titulos = Number(ipt_titulos.value);
+        msg = `O time ${time} tem ${titulos} títulos.`
+        
+        alert(msg)
+    }
+</script>

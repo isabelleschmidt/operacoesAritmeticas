@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 10</title>
+</head>
+<body>
+    <h1>Guerreiros do Dragon Ball</h1><br>
+    Insira o nome do guerreiro: <input type="text" id="ipt_nome"><br>
+    Insira o Ki normal do guerreiro: <input type="text" id="ipt_ki"><br>
+    <button onclick="verKi()">Ver Ki em cada forma: </button>
+</body>
+</html>
+<script>
+    function verKi(){
+        let nome = (ipt_nome.value);
+        let ki = Number(ipt_ki.value);
+        let superSayajin = ki * 50
+        let superSayajin2 = ki * 100
+
+        msg1 = `Ki Super Sayajin = ${superSayajin}`
+        msg2 = ` Ki Super Sayajin 2 = ${superSayajin2}`
+
+        alert(msg1);
+        alert(msg2);
+    }
+</script>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 14</title>
+</head>
+<body>
+    <h1>Transações bancárias</h1><br>
+    Valor a ser depositado: <input type="number" id="ipt_deposito"><br>
+    Valor a ser retirado: <input type="number" id="ipt_retirada"><br>
+    <button onclick="depositar()">Depositar</button><br>
+    <button onclick="retirar()">Retirar</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    let conta = 0
+    function depositar(){
+        let deposito = Number(ipt_deposito.value);
+        conta = conta + deposito
+        div_msg.innerHTML = `Depósito de R$${deposito} efetuado! Saldo atual: R$${conta}`
+    }
+    function retirar(){
+        let retirar = Number(ipt_retirada.value);
+        conta = conta - retirar
+        div_msg.innerHTML = `Retirada de R$${retirar} efetuada! Saldo atual: R$${conta}`
+    }
+</script>

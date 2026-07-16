@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 04</title>
+</head>
+<body>
+    <h1>Peso e altura</h1><br>
+    Entre com seu peso: <input type="text" id="ipt_peso"><br>
+    Entre com sua altura: <input type="text" id="ipt_altura">
+    <button onclick="falar()">Fale comigo!</button><br>
+    <div id="div_msg"></div>
+
+</body>
+</html>
+<script>
+    function falar(){
+        let peso = Number(ipt_peso.value);
+        let altura = Number(ipt_altura.value);
+        div_msg.innerHTML = `Você pesa ${peso}kg e tem ${altura}m de altura. `
+    }
+</script>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 11</title>
+</head>
+<body>
+    <h1>Operações Aritméticas</h1><br>
+    Insira um número: <input type="text" id="ipt_numero1"><br>
+    Insira outro número: <input type="text" id="ipt_numero2"><br>
+    <button onclick="soma()">Soma</button>
+    <button onclick="subtracao()">Subtração</button>
+    <button onclick="multiplicacao()">Multiplicação</button>
+    <button onclick="divisao()">Divisão</button>
+    <div id="div_msg"></div>
+
+</body>
+</html>
+<script>
+    function soma(){
+        let numero1 = Number(ipt_numero1.value)
+        let numero2= Number(ipt_numero2.value)
+        let soma = numero1 + numero2
+
+        div_msg.innerHTML = `A soma entre ${numero1} e ${numero2} é ${soma}.`
+    }
+
+    function subtracao(){
+        let numero1 = Number(ipt_numero1.value)
+        let numero2= Number(ipt_numero2.value)
+        let subtracao = numero1 - numero2
+
+         div_msg.innerHTML = `A diferença entre ${numero1} e ${numero2} é ${subtracao}.`
+    }
+    function multiplicacao(){
+        let numero1 = Number(ipt_numero1.value);
+        let numero2 = Number(ipt_numero2.value);
+        let multiplicacao = numero1 * numero2 
+
+        div_msg.innerHTML = `O produto entre ${numero1} e ${numero2} é ${multiplicacao}`
+    }
+
+    function divisao(){
+        let numero1 = Number(ipt_numero1.value);
+        let numero2 = Number(ipt_numero2.value);
+        let divisao = numero1 / numero2
+
+        div_msg.innerHTML = `A razão entre ${numero1} e ${numero2} é ${divisao}`
+    }
+
+</script>

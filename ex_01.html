@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>exercicio 1</title>
+</head>
+<body>
+    <h1>Pare, pense e siga!</h1>
+    <button onclick="pare()">Pare</button>
+    <button onclick="pense()">Pense</button>
+    <button onclick="siga()">Siga</button>
+    <div id="div_msg"></div><br>
+</body>
+</html>
+<script>
+    function pare(){
+        div_msg.innerHTML = `Pare e aguarde!`
+    }
+
+    function pense(){
+        div_msg.innerHTML = `Pense se pode seguir ou se deve parar!`
+    }
+    function siga(){
+        div_msg.innerHTML = `Pode seguir adiante!`
+    }
+</script>

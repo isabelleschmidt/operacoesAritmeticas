@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 02</title>
+</head>
+<body>
+    <h1>Notas</h1>
+    <input type="text" id="ipt_nota"><br>
+    <button onclick="opnVo()">Opinião da Vó</button><br>
+    <button onclick="opnMae()">Opinião da Mãe</button><br>
+    <div id="div_msg"></div>
+
+</body>
+</html>
+<script>
+
+    function opnVo(){
+    let nota = Number(ipt_nota.value);
+        if (nota >= 0 ) {
+        div_msg.innerHTML = `Muito bem, que neto inteligente, porque tirou ${nota}`
+        }
+    }
+
+    function opnMae(){
+        let nota = Number(ipt_nota.value);
+        if (nota >= 0) {
+            div_msg.innerHTML = `Não fez mais que tua obrigação com essa nota ${nota}.`
+        }
+    }
+</script>

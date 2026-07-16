@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 15</title>
+</head>
+<body>
+    <h1>Controle de votos</h1><br>
+    Quantidade de votos do candidato A: <input type="number" id="ipt_votosA"><br>
+    Quantidade de votos do candidato B: <input type="number" id="ipt_votosB"><br>
+    Quantidade de votos brancos: <input type="number" id="ipt_votosBrancos"><br>
+    Quantidade de votos nulos: <input type="number" id="ipt_votosNulos"><br>
+    <button onclick="resultado()">Resultado da eleição</button><br>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function resultado(){
+        let votosA = Number(ipt_votosA.value);
+        let votosB = Number(ipt_votosB.value);
+        let brancos = Number(ipt_votosBrancos.value);
+        let nulos = Number(ipt_votosNulos.value);
+        let total = votosA + votosB + brancos + nulos
+        let invalidos = brancos + nulos
+        let porcentagemA = (votosA * 100) / total
+        let porcentagemB = (votosB * 100) / total
+        let porcentagemInvalidos = (invalidos * 100) / total
+
+        div_msg.innerHTML = `Total de votos: ${total}<br>
+
+   Candidato A: ${porcentagemA.toFixed(2)}% (${votosA} votos)<br>
+
+   Candidato B: ${porcentagemB.toFixed(2)}% (${votosB} votos)<br>
+
+   Inválidos: ${invalidos.toFixed(2)}% (${invalidos} votos)<br>`
+    }
+</script>

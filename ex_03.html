@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 03</title>
+</head>
+<body>
+    <h1>Cidade natal</h1><br>
+    Insira sua cidade natal: <input type="text" id="ipt_cidade">
+    Insira seu ano de nascimento: <input type="text" id="ipt_anoNasc"><br>
+    <button onclick="cadastrar()">Cadastrar</button>
+    <div id="div_msg"></div>
+
+</body>
+</html>
+<script>
+    function cadastrar(){
+        let cidadeNatal = (ipt_cidade.value);
+        let anoNasc = Number(ipt_anoNasc.value);
+        div_msg.innerHTML = `Você nasceu na cidade de ${cidadeNatal} em ${anoNasc}.`
+    }
+</script>

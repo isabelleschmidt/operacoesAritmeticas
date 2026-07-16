@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 07 </title>
+</head>
+<body>
+    <h1>Consulta de aposentadoria</h1><br>
+    Insira a sua idade: <input type="text" id="ipt_idade"><br>
+    <button onclick="aposentadoriaHomem()">Aposentadoria homem</button>
+    <button onclick="aposentadoriaMulher()">Aposentadoria mulher</button>
+
+</body>
+</html>
+<script>
+    function aposentadoriaHomem(){
+        let idade = Number(ipt_idade.value);
+        let anos = 70 - idade
+
+        alert(`Faltam ${anos} anos para sua aposentadoria.`)
+    }
+    function aposentadoriaMulher(){
+        let idade = Number(ipt_idade.value);
+        let anos = 60 - idade
+
+        alert(`Faltam ${anos} anos para a sua aposentadoria.`)
+    }
+</script>

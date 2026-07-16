@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ex 12</title>
+</head>
+<body>
+    <h1>Cálculo de IMC</h1><br>
+    Insira seu peso: <input type="text" id="ipt_peso"><br>
+    Insira sua altura: <input type="text" id="ipt_altura"><br>
+    <button onclick="calcular()">Calcular IMC</button>
+    <div id="div_msg"></div>
+</body>
+</html>
+<script>
+    function calcular(){
+        let peso = Number(ipt_peso.value);
+        let altura = Number(ipt_altura.value);
+        let imc = peso / (altura * altura)
+
+        div_msg.innerHTML = `Seu imc é ${imc.toFixed(2)}.`
+    }
+</script>
